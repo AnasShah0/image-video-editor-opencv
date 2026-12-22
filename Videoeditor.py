@@ -1,3 +1,4 @@
+import os
 import tkinter as tk
 from tkinter import filedialog
 import cv2
@@ -21,7 +22,7 @@ audio_clip = None
 
 
 # Load the image
-bg_image = Image.open(""C:\\Users\MBG Traders\Desktop\\PAI PROJECT\\Pict.jpg")
+bg_image = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Pict.jpg"))
 bg_photo = ImageTk.PhotoImage(bg_image)
 
 # Create a Frame for the video player

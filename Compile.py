@@ -1,3 +1,4 @@
+import os
 from tkinter import Tk, Button, Label
 from PIL import Image, ImageTk
 import tkinter as tk
@@ -151,7 +152,7 @@ def open_second_page(root):
     second_page = Tk()
     second_page.title("Programming For Artificial Intelligence")
 
-    jpeg_image = Image.open(""C:\\Users\MBG Traders\Desktop\\PAI PROJECT\\Picture2.jpg")
+    jpeg_image = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Picture2.jpg"))
     png_image = jpeg_image.convert("RGBA")
     image = ImageTk.PhotoImage(png_image)
 
@@ -221,7 +222,7 @@ def main_page():
     root = Tk()
     root.title("Programming For Artificial Intelligence")
 
-    jpeg_image = Image.open(""C:\\Users\MBG Traders\Desktop\\PAI PROJECT\\Pict.jpg")
+    jpeg_image = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "Pict.jpg"))
     png_image = jpeg_image.convert("RGBA")
     image = ImageTk.PhotoImage(png_image)
 
